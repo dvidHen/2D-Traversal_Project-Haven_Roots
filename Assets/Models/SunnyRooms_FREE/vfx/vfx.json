@@ -1,0 +1,110 @@
+{
+ "note": "VFX flipbooks: horizontal strip, frame i at x = i * frame[0]; the same frames as single PNGs in frames_dir. Put the anchor (pixels inside a frame) on the effect point. blend \"add\" = draw with additive blending. glow = optional second strip with the same frames, always drawn with additive blending on top of the main strip. loop false = one-shot (remove after the last frame). Light comes from the top-left, like the kit. demo/vfx.js is a small Phaser 3 player for them.",
+ "vfx": {
+  "vfx_place_dust": {
+   "frames": 10,
+   "fps": 20,
+   "loop": false,
+   "blend": "normal",
+   "use": "one-shot when a piece is placed or dropped (anchor = centre of the footprint on the floor; scale with the footprint)",
+   "files": {
+    "@256": {
+     "strip": "vfx/@256/vfx_place_dust.png",
+     "glow": null,
+     "frame": [
+      224,
+      128
+     ],
+     "anchor": [
+      112.0,
+      92.0
+     ],
+     "frames_dir": "vfx/@256/frames/vfx_place_dust/"
+    },
+    "@128": {
+     "strip": "vfx/@128/vfx_place_dust.png",
+     "glow": null,
+     "frame": [
+      112,
+      64
+     ],
+     "anchor": [
+      56.0,
+      46.0
+     ],
+     "frames_dir": "vfx/@128/frames/vfx_place_dust/"
+    }
+   }
+  },
+  "vfx_clean_sparkle": {
+   "frames": 12,
+   "fps": 14,
+   "loop": false,
+   "blend": "normal",
+   "use": "one-shot when something is cleaned, fixed or finished (anchor = the piece, about its middle)",
+   "files": {
+    "@256": {
+     "strip": "vfx/@256/vfx_clean_sparkle.png",
+     "glow": "vfx/@256/vfx_clean_sparkle_glow.png",
+     "frame": [
+      160,
+      160
+     ],
+     "anchor": [
+      80.0,
+      104.0
+     ],
+     "frames_dir": "vfx/@256/frames/vfx_clean_sparkle/"
+    },
+    "@128": {
+     "strip": "vfx/@128/vfx_clean_sparkle.png",
+     "glow": "vfx/@128/vfx_clean_sparkle_glow.png",
+     "frame": [
+      80,
+      80
+     ],
+     "anchor": [
+      40.0,
+      52.0
+     ],
+     "frames_dir": "vfx/@128/frames/vfx_clean_sparkle/"
+    }
+   }
+  },
+  "vfx_kettle_steam": {
+   "frames": 12,
+   "fps": 10,
+   "loop": true,
+   "blend": "normal",
+   "use": "loop on a kettle spout, pot, cup or iron (anchor = where the steam leaves)",
+   "files": {
+    "@256": {
+     "strip": "vfx/@256/vfx_kettle_steam.png",
+     "glow": null,
+     "frame": [
+      96,
+      160
+     ],
+     "anchor": [
+      48.0,
+      150.0
+     ],
+     "frames_dir": "vfx/@256/frames/vfx_kettle_steam/"
+    },
+    "@128": {
+     "strip": "vfx/@128/vfx_kettle_steam.png",
+     "glow": null,
+     "frame": [
+      48,
+      80
+     ],
+     "anchor": [
+      24.0,
+      75.0
+     ],
+     "frames_dir": "vfx/@128/frames/vfx_kettle_steam/"
+    }
+   }
+  }
+ }
+}

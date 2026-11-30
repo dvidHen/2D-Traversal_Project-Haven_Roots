@@ -1,0 +1,4640 @@
+{
+"TW": 256,
+"origin": [
+1441.76,
+479.48
+],
+"variants": {
+"sconce_{s}_y": {
+"on": {
+"name": "sconce_on_y",
+"file": "decor/sconce_on_y@256.png",
+"anchor": [
+35.4,
+306.1
+],
+"size": [
+44,
+314
+]
+},
+"off": {
+"name": "sconce_off_y",
+"file": "decor/sconce_off_y@256.png",
+"anchor": [
+35.4,
+310.3
+],
+"size": [
+44,
+318
+]
+}
+},
+"tv_{s}": {
+"on": {
+"name": "tv_on",
+"file": "furniture/tv_on@256.png",
+"anchor": [
+286.9,
+425.8
+],
+"size": [
+424,
+431
+]
+},
+"off": {
+"name": "tv_off",
+"file": "furniture/tv_off@256.png",
+"anchor": [
+257.9,
+387.4
+],
+"size": [
+387,
+390
+]
+}
+},
+"floor_lamp_{s}": {
+"on": {
+"name": "floor_lamp_on",
+"file": "furniture/floor_lamp_on@256.png",
+"anchor": [
+138.3,
+419.2
+],
+"size": [
+275,
+445
+]
+},
+"off": {
+"name": "floor_lamp_off",
+"file": "furniture/floor_lamp_off@256.png",
+"anchor": [
+125.3,
+365.2
+],
+"size": [
+255,
+368
+]
+}
+},
+"fridge_{s}": {
+"closed": {
+"name": "fridge_closed",
+"file": "furniture/fridge_closed@256.png",
+"anchor": [
+117.5,
+402.6
+],
+"size": [
+258,
+402
+]
+},
+"open": {
+"name": "fridge_open",
+"file": "furniture/fridge_open@256.png",
+"anchor": [
+171.7,
+400.4
+],
+"size": [
+314,
+402
+]
+}
+},
+"stove_{s}": {
+"on": {
+"name": "stove_on",
+"file": "furniture/stove_on@256.png",
+"anchor": [
+124.2,
+262.6
+],
+"size": [
+258,
+264
+]
+},
+"off": {
+"name": "stove_off",
+"file": "furniture/stove_off@256.png",
+"anchor": [
+131.0,
+258.1
+],
+"size": [
+260,
+262
+]
+}
+},
+"upper_cabinet_{s}": {
+"closed": {
+"name": "upper_cabinet_closed",
+"file": "furniture/upper_cabinet_closed@256.png",
+"anchor": [
+33.0,
+450.6
+],
+"size": [
+146,
+175
+]
+},
+"open": {
+"name": "upper_cabinet_open",
+"file": "furniture/upper_cabinet_open@256.png",
+"anchor": [
+77.8,
+486.0
+],
+"size": [
+184,
+190
+]
+}
+},
+"nightstand_{s}": {
+"on": {
+"name": "nightstand_on",
+"file": "furniture/nightstand_on@256.png",
+"anchor": [
+141.6,
+307.2
+],
+"size": [
+275,
+325
+]
+},
+"off": {
+"name": "nightstand_off",
+"file": "furniture/nightstand_off@256.png",
+"anchor": [
+127.5,
+260.5
+],
+"size": [
+259,
+262
+]
+}
+},
+"wardrobe_x_{s}": {
+"closed": {
+"name": "wardrobe_x_closed",
+"file": "furniture/wardrobe_x_closed@256.png",
+"anchor": [
+81.0,
+495.4
+],
+"size": [
+324,
+478
+]
+},
+"open": {
+"name": "wardrobe_x_open",
+"file": "furniture/wardrobe_x_open@256.png",
+"anchor": [
+84.7,
+502.4
+],
+"size": [
+406,
+509
+]
+}
+},
+"console_{s}": {
+"on": {
+"name": "console_on",
+"file": "furniture/console_on@256.png",
+"anchor": [
+221.4,
+408.8
+],
+"size": [
+307,
+381
+]
+},
+"off": {
+"name": "console_off",
+"file": "furniture/console_off@256.png",
+"anchor": [
+206.7,
+374.2
+],
+"size": [
+293,
+346
+]
+}
+}
+},
+"items": [
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 0,
+"y": 0,
+"depth": -1000.0,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 0,
+"y": 1,
+"depth": -999.999,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 1,
+"y": 0,
+"depth": -999.999,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 0,
+"y": 2,
+"depth": -999.998,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 1,
+"y": 1,
+"depth": -999.998,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 2,
+"y": 0,
+"depth": -999.998,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 0,
+"y": 3,
+"depth": -999.997,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 1,
+"y": 2,
+"depth": -999.997,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 2,
+"y": 1,
+"depth": -999.997,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 3,
+"y": 0,
+"depth": -999.997,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 0,
+"y": 4,
+"depth": -999.996,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 1,
+"y": 3,
+"depth": -999.996,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 2,
+"y": 2,
+"depth": -999.996,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 3,
+"y": 1,
+"depth": -999.996,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 4,
+"y": 0,
+"depth": -999.996,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 1,
+"y": 4,
+"depth": -999.995,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 2,
+"y": 3,
+"depth": -999.995,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 3,
+"y": 2,
+"depth": -999.995,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 4,
+"y": 1,
+"depth": -999.995,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 5,
+"y": 0,
+"depth": -999.995,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 0,
+"y": 5,
+"depth": -999.995,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 2,
+"y": 4,
+"depth": -999.994,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 3,
+"y": 3,
+"depth": -999.994,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 4,
+"y": 2,
+"depth": -999.994,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 5,
+"y": 1,
+"depth": -999.994,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 6,
+"y": 0,
+"depth": -999.994,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 0,
+"y": 6,
+"depth": -999.994,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 1,
+"y": 5,
+"depth": -999.994,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 3,
+"y": 4,
+"depth": -999.993,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 4,
+"y": 3,
+"depth": -999.993,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 5,
+"y": 2,
+"depth": -999.993,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 6,
+"y": 1,
+"depth": -999.993,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 7,
+"y": 0,
+"depth": -999.993,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 0,
+"y": 7,
+"depth": -999.993,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 1,
+"y": 6,
+"depth": -999.993,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 2,
+"y": 5,
+"depth": -999.993,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 4,
+"y": 4,
+"depth": -999.992,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 5,
+"y": 3,
+"depth": -999.992,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 6,
+"y": 2,
+"depth": -999.992,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 7,
+"y": 1,
+"depth": -999.992,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 8,
+"y": 0,
+"depth": -999.992,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 0,
+"y": 8,
+"depth": -999.992,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 1,
+"y": 7,
+"depth": -999.992,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 2,
+"y": 6,
+"depth": -999.992,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 3,
+"y": 5,
+"depth": -999.992,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 5,
+"y": 4,
+"depth": -999.991,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 6,
+"y": 3,
+"depth": -999.991,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 7,
+"y": 2,
+"depth": -999.991,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 8,
+"y": 1,
+"depth": -999.991,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 9,
+"y": 0,
+"depth": -999.991,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 0,
+"y": 9,
+"depth": -999.991,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 1,
+"y": 8,
+"depth": -999.991,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 2,
+"y": 7,
+"depth": -999.991,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 3,
+"y": 6,
+"depth": -999.991,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 4,
+"y": 5,
+"depth": -999.991,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_oak",
+"x": 6,
+"y": 4,
+"depth": -999.99,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_oak@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 7,
+"y": 3,
+"depth": -999.99,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 8,
+"y": 2,
+"depth": -999.99,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 9,
+"y": 1,
+"depth": -999.99,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 10,
+"y": 0,
+"depth": -999.99,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 1,
+"y": 9,
+"depth": -999.99,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 2,
+"y": 8,
+"depth": -999.99,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 3,
+"y": 7,
+"depth": -999.99,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 4,
+"y": 6,
+"depth": -999.99,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 5,
+"y": 5,
+"depth": -999.99,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 7,
+"y": 4,
+"depth": -999.989,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 8,
+"y": 3,
+"depth": -999.989,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 9,
+"y": 2,
+"depth": -999.989,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 10,
+"y": 1,
+"depth": -999.989,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 11,
+"y": 0,
+"depth": -999.989,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 2,
+"y": 9,
+"depth": -999.989,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 3,
+"y": 8,
+"depth": -999.989,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 4,
+"y": 7,
+"depth": -999.989,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 5,
+"y": 6,
+"depth": -999.989,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 6,
+"y": 5,
+"depth": -999.989,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 8,
+"y": 4,
+"depth": -999.988,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 9,
+"y": 3,
+"depth": -999.988,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 10,
+"y": 2,
+"depth": -999.988,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 11,
+"y": 1,
+"depth": -999.988,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 3,
+"y": 9,
+"depth": -999.988,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 4,
+"y": 8,
+"depth": -999.988,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 5,
+"y": 7,
+"depth": -999.988,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 6,
+"y": 6,
+"depth": -999.988,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 7,
+"y": 5,
+"depth": -999.988,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 9,
+"y": 4,
+"depth": -999.987,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 10,
+"y": 3,
+"depth": -999.987,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 11,
+"y": 2,
+"depth": -999.987,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 4,
+"y": 9,
+"depth": -999.987,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 5,
+"y": 8,
+"depth": -999.987,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 6,
+"y": 7,
+"depth": -999.987,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 7,
+"y": 6,
+"depth": -999.987,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 8,
+"y": 5,
+"depth": -999.987,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 10,
+"y": 4,
+"depth": -999.986,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 11,
+"y": 3,
+"depth": -999.986,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_carpet",
+"x": 5,
+"y": 9,
+"depth": -999.986,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_carpet@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 6,
+"y": 8,
+"depth": -999.986,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 7,
+"y": 7,
+"depth": -999.986,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 8,
+"y": 6,
+"depth": -999.986,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 9,
+"y": 5,
+"depth": -999.986,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_checker",
+"x": 11,
+"y": 4,
+"depth": -999.985,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_checker@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 6,
+"y": 9,
+"depth": -999.985,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 7,
+"y": 8,
+"depth": -999.985,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 8,
+"y": 7,
+"depth": -999.985,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 9,
+"y": 6,
+"depth": -999.985,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 10,
+"y": 5,
+"depth": -999.985,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 7,
+"y": 9,
+"depth": -999.984,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 8,
+"y": 8,
+"depth": -999.984,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 9,
+"y": 7,
+"depth": -999.984,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 10,
+"y": 6,
+"depth": -999.984,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 11,
+"y": 5,
+"depth": -999.984,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_bathtile",
+"x": 8,
+"y": 9,
+"depth": -999.983,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_bathtile@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 9,
+"y": 8,
+"depth": -999.983,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 10,
+"y": 7,
+"depth": -999.983,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 11,
+"y": 6,
+"depth": -999.983,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 9,
+"y": 9,
+"depth": -999.982,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 10,
+"y": 8,
+"depth": -999.982,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 11,
+"y": 7,
+"depth": -999.982,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 10,
+"y": 9,
+"depth": -999.981,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 11,
+"y": 8,
+"depth": -999.981,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "floor",
+"name": "floor_stone",
+"x": 11,
+"y": 9,
+"depth": -999.98,
+"anchor": [
+128.0,
+0
+],
+"size": [
+256,
+128
+],
+"file": "floors/floor_stone@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "rug",
+"name": "rug_living_x",
+"x": 1.3,
+"y": 1.5,
+"depth": -499.9972,
+"anchor": [
+170.5,
+4.0
+],
+"size": [
+434,
+223
+],
+"file": "rugs/rug_living_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "rug",
+"name": "rug_round",
+"x": 2.4,
+"y": 7.0,
+"depth": -499.9906,
+"anchor": [
+187.8,
+4.0
+],
+"size": [
+374,
+193
+],
+"file": "rugs/rug_round@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "rug",
+"name": "bath_mat_x",
+"x": 6.9,
+"y": 8.3,
+"depth": -499.9848,
+"anchor": [
+68.0,
+4.0
+],
+"size": [
+179,
+95
+],
+"file": "rugs/bath_mat_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "rug",
+"name": "rug_runner_y",
+"x": 10.1,
+"y": 6.4,
+"depth": -499.9835,
+"anchor": [
+269.4,
+4.0
+],
+"size": [
+379,
+195
+],
+"file": "rugs/rug_runner_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_post_tall_x",
+"x": -0.16,
+"y": -0.16,
+"depth": -120,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_sage_post_tall_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_tall_y",
+"x": -0.16,
+"y": 0,
+"depth": -100.5,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_sage_tall_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_tall_y",
+"x": -0.16,
+"y": 1,
+"depth": -100.49,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_sage_tall_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_window_y",
+"x": -0.16,
+"y": 2,
+"depth": -100.48,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_sage_window_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_tall_y",
+"x": -0.16,
+"y": 3,
+"depth": -100.47,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_sage_tall_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_tall_y",
+"x": -0.16,
+"y": 4,
+"depth": -100.46,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_sage_tall_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_blue_tall_y",
+"x": -0.16,
+"y": 5,
+"depth": -100.45,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_blue_tall_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_blue_window_y",
+"x": -0.16,
+"y": 6,
+"depth": -100.44,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_blue_window_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_blue_tall_y",
+"x": -0.16,
+"y": 7,
+"depth": -100.43,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_blue_tall_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_blue_tall_y",
+"x": -0.16,
+"y": 8,
+"depth": -100.42,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_blue_tall_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_blue_tall_y",
+"x": -0.16,
+"y": 9,
+"depth": -100.41,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_blue_tall_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_tall_x",
+"x": 0,
+"y": -0.16,
+"depth": -100.0,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_sage_tall_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_window_x",
+"x": 1,
+"y": -0.16,
+"depth": -99.99,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_sage_window_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_tall_x",
+"x": 2,
+"y": -0.16,
+"depth": -99.98,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_sage_tall_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_tall_x",
+"x": 3,
+"y": -0.16,
+"depth": -99.97,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_sage_tall_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_window_x",
+"x": 4,
+"y": -0.16,
+"depth": -99.96,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_sage_window_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_tall_x",
+"x": 5,
+"y": -0.16,
+"depth": -99.95,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_sage_tall_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_tall_x",
+"x": 6,
+"y": -0.16,
+"depth": -99.94,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_sage_tall_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_tall_x",
+"x": 7,
+"y": -0.16,
+"depth": -99.93,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_cream_tall_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_backsplash_x",
+"x": 8,
+"y": -0.16,
+"depth": -99.92,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_cream_backsplash_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_backsplash_x",
+"x": 9,
+"y": -0.16,
+"depth": -99.91,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_cream_backsplash_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_backsplash_x",
+"x": 10,
+"y": -0.16,
+"depth": -99.9,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_cream_backsplash_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_window_x",
+"x": 11,
+"y": -0.16,
+"depth": -99.89,
+"anchor": [
+132.0,
+419.0
+],
+"size": [
+264,
+551
+],
+"file": "walls/wall_cream_window_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "decor",
+"name": "painting_landscape_y",
+"x": 0,
+"y": 3.0,
+"depth": -50,
+"anchor": [
+131.4,
+294.6
+],
+"size": [
+140,
+302
+],
+"file": "decor/painting_landscape_y@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+0,
+1.0
+]
+},
+{
+"kind": "decor",
+"name": "wall_clock_x",
+"x": 2.8,
+"y": 0,
+"depth": -50,
+"anchor": [
+4.6,
+341.5
+],
+"size": [
+63,
+349
+],
+"file": "decor/wall_clock_x@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+0.4,
+0
+]
+},
+{
+"kind": "decor",
+"name": "curtains_x",
+"x": 0.8,
+"y": 0,
+"depth": -50,
+"anchor": [
+4.6,
+337.9
+],
+"size": [
+191,
+389
+],
+"file": "decor/curtains_x@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1.4,
+0
+]
+},
+{
+"kind": "decor",
+"name": "curtains_x",
+"x": 3.8,
+"y": 0,
+"depth": -50,
+"anchor": [
+4.6,
+337.9
+],
+"size": [
+191,
+389
+],
+"file": "decor/curtains_x@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1.4,
+0
+]
+},
+{
+"kind": "decor",
+"name": "curtains_y",
+"x": 0,
+"y": 1.8,
+"depth": -50,
+"anchor": [
+182.6,
+337.9
+],
+"size": [
+191,
+389
+],
+"file": "decor/curtains_y@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+0,
+1.4
+]
+},
+{
+"kind": "decor",
+"name": "curtains_y",
+"x": 0,
+"y": 5.8,
+"depth": -50,
+"anchor": [
+182.6,
+337.9
+],
+"size": [
+191,
+389
+],
+"file": "decor/curtains_y@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+0,
+1.4
+]
+},
+{
+"kind": "decor",
+"name": "painting_abstract_y",
+"x": 0,
+"y": 7.0,
+"depth": -50,
+"anchor": [
+80.2,
+353.1
+],
+"size": [
+88,
+361
+],
+"file": "decor/painting_abstract_y@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+0,
+0.6
+]
+},
+{
+"kind": "decor",
+"name": "sconce_on_y",
+"x": 0,
+"y": 5.35,
+"depth": -50,
+"anchor": [
+35.4,
+306.1
+],
+"size": [
+44,
+314
+],
+"file": "decor/sconce_on_y@256.png",
+"tmpl": "sconce_{s}_y",
+"z": 0,
+"fp": [
+0,
+0.25
+],
+"state": "on"
+},
+{
+"kind": "obj",
+"name": "plant",
+"x": 1,
+"y": 1,
+"depth": 2,
+"anchor": [
+128.8,
+418.1
+],
+"size": [
+259,
+422
+],
+"file": "furniture/plant@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "obj",
+"name": "books",
+"x": 3.15,
+"y": 3.2,
+"depth": 4.6,
+"anchor": [
+78.5,
+167.51999999999998
+],
+"size": [
+158,
+103
+],
+"file": "clutter/books@256.png",
+"tmpl": null,
+"z": 0.42
+},
+{
+"kind": "obj",
+"name": "mug",
+"x": 3.5,
+"y": 3.45,
+"depth": 4.7,
+"anchor": [
+47.4,
+134.82
+],
+"size": [
+104,
+70
+],
+"file": "clutter/mug@256.png",
+"tmpl": null,
+"z": 0.42
+},
+{
+"kind": "obj",
+"name": "tv_on",
+"x": 4,
+"y": 1,
+"depth": 5,
+"anchor": [
+286.9,
+425.8
+],
+"size": [
+424,
+431
+],
+"file": "furniture/tv_on@256.png",
+"tmpl": "tv_{s}",
+"z": 0,
+"fp": [
+2,
+1
+],
+"state": "on"
+},
+{
+"kind": "obj",
+"name": "sofa_x",
+"x": 1,
+"y": 4,
+"depth": 5,
+"anchor": [
+110.6,
+326.8
+],
+"size": [
+386,
+337
+],
+"file": "furniture/sofa_x@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+2
+]
+},
+{
+"kind": "obj",
+"name": "coffee_table",
+"x": 3,
+"y": 3,
+"depth": 6,
+"anchor": [
+126.5,
+166.6
+],
+"size": [
+255,
+174
+],
+"file": "furniture/coffee_table@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "wall",
+"name": "wall_blue_cut_x",
+"x": 0,
+"y": 4.92,
+"depth": 6.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_blue_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "obj",
+"name": "bookshelf_y",
+"x": 6,
+"y": 1,
+"depth": 7,
+"anchor": [
+121.2,
+415.0
+],
+"size": [
+251,
+418
+],
+"file": "furniture/bookshelf_y@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "obj",
+"name": "nightstand_on",
+"x": 1,
+"y": 6,
+"depth": 7,
+"anchor": [
+141.6,
+307.2
+],
+"size": [
+275,
+325
+],
+"file": "furniture/nightstand_on@256.png",
+"tmpl": "nightstand_{s}",
+"z": 0,
+"fp": [
+1,
+1
+],
+"state": "on"
+},
+{
+"kind": "wall",
+"name": "wall_blue_cut_x",
+"x": 1,
+"y": 4.92,
+"depth": 7.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_blue_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "obj",
+"name": "floor_lamp_on",
+"x": 7,
+"y": 1,
+"depth": 8,
+"anchor": [
+138.3,
+419.2
+],
+"size": [
+275,
+445
+],
+"file": "furniture/floor_lamp_on@256.png",
+"tmpl": "floor_lamp_{s}",
+"z": 0,
+"fp": [
+1,
+1
+],
+"state": "on"
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_y",
+"x": 6.92,
+"y": 0,
+"depth": 8.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_blue_cut_x",
+"x": 2,
+"y": 4.92,
+"depth": 8.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_blue_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "obj",
+"name": "armchair_y",
+"x": 5,
+"y": 4,
+"depth": 9,
+"anchor": [
+128.0,
+256.6
+],
+"size": [
+261,
+269
+],
+"file": "furniture/armchair_y@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "obj",
+"name": "fridge_closed",
+"x": 8,
+"y": 1,
+"depth": 9,
+"anchor": [
+117.5,
+402.6
+],
+"size": [
+258,
+402
+],
+"file": "furniture/fridge_closed@256.png",
+"tmpl": "fridge_{s}",
+"z": 0,
+"fp": [
+1,
+1
+],
+"state": "closed"
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_y",
+"x": 6.92,
+"y": 1,
+"depth": 9.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "obj",
+"name": "upper_cabinet_closed",
+"x": 9,
+"y": 1,
+"depth": 9.05,
+"anchor": [
+33.0,
+450.6
+],
+"size": [
+146,
+175
+],
+"file": "furniture/upper_cabinet_closed@256.png",
+"tmpl": "upper_cabinet_{s}",
+"z": 0,
+"fp": [
+1,
+1
+],
+"state": "closed"
+},
+{
+"kind": "obj",
+"name": "counter_sink",
+"x": 9,
+"y": 1,
+"depth": 10,
+"anchor": [
+129.0,
+273.2
+],
+"size": [
+260,
+277
+],
+"file": "furniture/counter_sink@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "obj",
+"name": "bed_x",
+"x": 2,
+"y": 8,
+"depth": 10,
+"anchor": [
+256.1,
+443.4
+],
+"size": [
+516,
+448
+],
+"file": "furniture/bed_x@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+2,
+2
+]
+},
+{
+"kind": "wall",
+"name": "wall_blue_cut_x",
+"x": 4,
+"y": 4.92,
+"depth": 10.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_blue_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "obj",
+"name": "hood",
+"x": 10,
+"y": 1,
+"depth": 10.05,
+"anchor": [
+41.0,
+451.2
+],
+"size": [
+159,
+192
+],
+"file": "furniture/hood@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "obj",
+"name": "vase",
+"x": 5.25,
+"y": 6.2,
+"depth": 10.2,
+"anchor": [
+53.2,
+318.76
+],
+"size": [
+107,
+167
+],
+"file": "clutter/vase@256.png",
+"tmpl": null,
+"z": 0.96
+},
+{
+"kind": "obj",
+"name": "chair_y",
+"x": 9,
+"y": 2,
+"depth": 10.5,
+"anchor": [
+130.0,
+258.4
+],
+"size": [
+260,
+262
+],
+"file": "furniture/chair_y@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "obj",
+"name": "chair_x",
+"x": 8,
+"y": 3,
+"depth": 10.6,
+"anchor": [
+65.3,
+246.9
+],
+"size": [
+176,
+228
+],
+"file": "furniture/chair_x@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "obj",
+"name": "stove_on",
+"x": 10,
+"y": 1,
+"depth": 11,
+"anchor": [
+124.2,
+262.6
+],
+"size": [
+258,
+264
+],
+"file": "furniture/stove_on@256.png",
+"tmpl": "stove_{s}",
+"z": 0,
+"fp": [
+1,
+1
+],
+"state": "on"
+},
+{
+"kind": "obj",
+"name": "wardrobe_x_closed",
+"x": 1,
+"y": 10,
+"depth": 11,
+"anchor": [
+81.0,
+495.4
+],
+"size": [
+324,
+478
+],
+"file": "furniture/wardrobe_x_closed@256.png",
+"tmpl": "wardrobe_x_{s}",
+"z": 0,
+"fp": [
+1,
+2
+],
+"state": "closed"
+},
+{
+"kind": "obj",
+"name": "dresser",
+"x": 5,
+"y": 6,
+"depth": 11,
+"anchor": [
+84.3,
+259.2
+],
+"size": [
+190,
+240
+],
+"file": "furniture/dresser@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_y",
+"x": 6.92,
+"y": 3,
+"depth": 11.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_blue_cut_x",
+"x": 5,
+"y": 4.92,
+"depth": 11.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_blue_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_blue_cut_x",
+"x": 0,
+"y": 9.92,
+"depth": 11.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_blue_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "obj",
+"name": "upper_cabinet_open",
+"x": 11,
+"y": 1,
+"depth": 11.05,
+"anchor": [
+77.8,
+486.0
+],
+"size": [
+184,
+190
+],
+"file": "furniture/upper_cabinet_open@256.png",
+"tmpl": "upper_cabinet_{s}",
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "obj",
+"name": "teapot",
+"x": 11.15,
+"y": 1.2,
+"depth": 11.2,
+"anchor": [
+55.9,
+226.5
+],
+"size": [
+108,
+82
+],
+"file": "clutter/teapot@256.png",
+"tmpl": null,
+"z": 0.9
+},
+{
+"kind": "obj",
+"name": "fruitbowl",
+"x": 9.4,
+"y": 3.25,
+"depth": 11.2,
+"anchor": [
+71.0,
+204.2
+],
+"size": [
+149,
+105
+],
+"file": "clutter/fruitbowl@256.png",
+"tmpl": null,
+"z": 0.75
+},
+{
+"kind": "obj",
+"name": "plates",
+"x": 10.2,
+"y": 3.3,
+"depth": 11.3,
+"anchor": [
+72.2,
+200.1
+],
+"size": [
+143,
+85
+],
+"file": "clutter/plates@256.png",
+"tmpl": null,
+"z": 0.75
+},
+{
+"kind": "obj",
+"name": "chair_y",
+"x": 10,
+"y": 2,
+"depth": 11.5,
+"anchor": [
+130.0,
+258.4
+],
+"size": [
+260,
+262
+],
+"file": "furniture/chair_y@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "obj",
+"name": "counter_drawers",
+"x": 11,
+"y": 1,
+"depth": 12,
+"anchor": [
+128.1,
+257.7
+],
+"size": [
+259,
+262
+],
+"file": "furniture/counter_drawers@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_y",
+"x": 6.92,
+"y": 4,
+"depth": 12.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_x",
+"x": 6,
+"y": 4.92,
+"depth": 12.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_y",
+"x": 5.92,
+"y": 5,
+"depth": 12.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_blue_cut_x",
+"x": 1,
+"y": 9.92,
+"depth": 12.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_blue_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "obj",
+"name": "plant",
+"x": 12,
+"y": 1,
+"depth": 13,
+"anchor": [
+128.8,
+418.1
+],
+"size": [
+259,
+422
+],
+"file": "furniture/plant@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "obj",
+"name": "dining_table",
+"x": 10,
+"y": 3,
+"depth": 13,
+"anchor": [
+265.0,
+287.5
+],
+"size": [
+387,
+298
+],
+"file": "furniture/dining_table@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+2,
+1
+]
+},
+{
+"kind": "obj",
+"name": "washer",
+"x": 7,
+"y": 6,
+"depth": 13,
+"anchor": [
+87.2,
+236.2
+],
+"size": [
+182,
+219
+],
+"file": "furniture/washer@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_y",
+"x": 5.92,
+"y": 6,
+"depth": 13.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_blue_cut_x",
+"x": 2,
+"y": 9.92,
+"depth": 13.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_blue_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_y",
+"x": 11.92,
+"y": 0,
+"depth": 13.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "obj",
+"name": "toilet_x",
+"x": 7,
+"y": 7,
+"depth": 14,
+"anchor": [
+123.6,
+230.4
+],
+"size": [
+259,
+231
+],
+"file": "furniture/toilet_x@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_x",
+"x": 8,
+"y": 4.92,
+"depth": 14.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_y",
+"x": 5.92,
+"y": 7,
+"depth": 14.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_blue_cut_x",
+"x": 3,
+"y": 9.92,
+"depth": 14.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_blue_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_y",
+"x": 11.92,
+"y": 1,
+"depth": 14.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "obj",
+"name": "vanity",
+"x": 9,
+"y": 6,
+"depth": 15,
+"anchor": [
+74.2,
+237.2
+],
+"size": [
+176,
+214
+],
+"file": "furniture/vanity@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_y",
+"x": 5.92,
+"y": 8,
+"depth": 15.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_cut_y",
+"x": 8.92,
+"y": 5,
+"depth": 15.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_sage_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_blue_cut_x",
+"x": 4,
+"y": 9.92,
+"depth": 15.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_blue_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_y",
+"x": 11.92,
+"y": 2,
+"depth": 15.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "obj",
+"name": "plant",
+"x": 6,
+"y": 10,
+"depth": 16,
+"anchor": [
+128.8,
+418.1
+],
+"size": [
+259,
+422
+],
+"file": "furniture/plant@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "wall",
+"name": "wall_sage_cut_x",
+"x": 10,
+"y": 4.92,
+"depth": 16.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_sage_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_y",
+"x": 5.92,
+"y": 9,
+"depth": 16.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_cut_y",
+"x": 8.92,
+"y": 6,
+"depth": 16.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_sage_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_blue_cut_x",
+"x": 5,
+"y": 9.92,
+"depth": 16.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_blue_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_y",
+"x": 11.92,
+"y": 3,
+"depth": 16.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_cut_x",
+"x": 11,
+"y": 4.92,
+"depth": 17.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_sage_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_x",
+"x": 6,
+"y": 9.92,
+"depth": 17.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_y",
+"x": 11.92,
+"y": 4,
+"depth": 17.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "obj",
+"name": "console_on",
+"x": 12,
+"y": 6,
+"depth": 18,
+"anchor": [
+221.4,
+408.8
+],
+"size": [
+307,
+381
+],
+"file": "furniture/console_on@256.png",
+"tmpl": "console_{s}",
+"z": 0,
+"fp": [
+2,
+1
+],
+"state": "on"
+},
+{
+"kind": "wall",
+"name": "wall_sage_cut_y",
+"x": 8.92,
+"y": 8,
+"depth": 18.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_sage_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_x",
+"x": 7,
+"y": 9.92,
+"depth": 18.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_cut_y",
+"x": 11.92,
+"y": 5,
+"depth": 18.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_sage_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "obj",
+"name": "bathtub",
+"x": 9,
+"y": 10,
+"depth": 19,
+"anchor": [
+234.7,
+293.7
+],
+"size": [
+389,
+286
+],
+"file": "furniture/bathtub@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+2,
+1
+]
+},
+{
+"kind": "wall",
+"name": "wall_sage_cut_y",
+"x": 8.92,
+"y": 9,
+"depth": 19.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_sage_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_cream_cut_x",
+"x": 8,
+"y": 9.92,
+"depth": 19.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_cream_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_cut_y",
+"x": 11.92,
+"y": 6,
+"depth": 19.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_sage_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "obj",
+"name": "coat_rack",
+"x": 12,
+"y": 8,
+"depth": 20,
+"anchor": [
+58.8,
+255.8
+],
+"size": [
+116,
+226
+],
+"file": "furniture/coat_rack@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "wall",
+"name": "wall_sage_cut_x",
+"x": 9,
+"y": 9.92,
+"depth": 20.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_sage_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_cut_y",
+"x": 11.92,
+"y": 7,
+"depth": 20.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_sage_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_cut_y",
+"x": 11.92,
+"y": 8,
+"depth": 21.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_sage_cut_y@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "obj",
+"name": "shoe_bench",
+"x": 12,
+"y": 10,
+"depth": 22,
+"anchor": [
+72.1,
+168.6
+],
+"size": [
+163,
+144
+],
+"file": "furniture/shoe_bench@256.png",
+"tmpl": null,
+"z": 0,
+"fp": [
+1,
+1
+]
+},
+{
+"kind": "wall",
+"name": "wall_sage_cut_x",
+"x": 11,
+"y": 9.92,
+"depth": 22.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_sage_cut_x@256.png",
+"tmpl": null,
+"z": 0
+},
+{
+"kind": "wall",
+"name": "wall_sage_cut_y",
+"x": 11.92,
+"y": 9,
+"depth": 22.02,
+"anchor": [
+132.0,
+107.0
+],
+"size": [
+264,
+239
+],
+"file": "walls/wall_sage_cut_y@256.png",
+"tmpl": null,
+"z": 0
+}
+]
+}
