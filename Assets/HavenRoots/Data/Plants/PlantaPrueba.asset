@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 953f5c3a46010460e8412c9738dfeabc, type: 3}
+  m_Name: PlantaPrueba
+  m_EditorClassIdentifier: Assembly-CSharp::PlantDefinition
+  plantName: Planta Prueba
+  description: 
+  price: 0
+  dailyWaterRequirement: 12
+  maximumWaterLimit: 0
+  minimumWaterLimit: 0
+  dailyNutrientRequirement: 12
+  maximumNutrientsLimit: 0
+  minimumNutrientsLimit: 0
+  dailyLightRequirement: 50
+  maximumLightLimit: 0
+  minimumLightLimit: 0
+  minimumTemperatureLimit: 0
+  maximumTemperatureLimit: 0
+  minimumHumidityLimit: 0
+  maximumHumidityLimit: 0
+  baseGrowthPorcentage: 0
+  rewardProgressThreehold: 0
